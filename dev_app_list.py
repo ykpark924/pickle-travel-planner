@@ -5,7 +5,7 @@
 목록을 바꾸려면 json 을 고치고 --sync 를 다시 돌린 뒤 배포한다.
 """
 
-DEV_APP_LIST_VERSION = "661a84f58ab2014f"
+DEV_APP_LIST_VERSION = "93fa992978db3ef9"
 
 # id · label · url · kind(game|mini-app|web) · order (미니앱은 repo_url = GitHub 주소)
 DEFAULT_DEV_APPS = [
@@ -47,5 +47,13 @@ DEFAULT_DEV_APPS = [
         'kind': 'mini-app',
         'repo_url': 'https://github.com/ykpark924/pickle-game-arcade',
         "order": 5,
+    },
+    {
+        'id': 'mini-app-yellow-ribbon',
+        'label': '🎗️ 옐로리본 가이드',
+        'url': 'pickle://mini-app?id=2a7133e8-0984-4d25-913b-b308f570c697',
+        'kind': 'mini-app',
+        'repo_url': 'https://github.com/ykpark924/pickle-yellow-ribbon',
+        "order": 6,
     },
 ]
