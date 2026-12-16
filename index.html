@@ -12,7 +12,7 @@
 <div class="topbar" id="topbar">
 <span class="tb-title" id="tbTitle">✈️ 여행 계획</span>
 <span class="tb-ver mono" id="verChip">v2026.12.15-r14</span>
-<span class="tb-users" id="usersBadge" hidden>👥 사용자 1명</span>
+<span class="tb-users" id="usersBadge" hidden>1명</span>
 <button class="tb-btn" type="button" id="noticeBtn" title="공지 · 업데이트 내역" aria-label="공지 · 업데이트 내역">📢</button>
 <button class="tb-btn build" type="button" id="buildBtn" title="📲 앱 설치 · 내 피클에 설치하거나 설치 파일(.zip) 받기">
 <span aria-hidden="true">📲</span><span class="tb-build-label">앱 설치</span>
@@ -2123,10 +2123,8 @@ el.textContent = "";
 el.removeAttribute("title");
 return;
 }
-var others = parseInt(st.member_users, 10) || 0;
-el.textContent = "👥 사용자 " + total + "명";
-el.title = "이 여행 앱을 본인 포함 " + total + "명이 쓰고 있어요" +
-(others > 0 ? " (나 말고 " + others + "명)" : "");
+el.textContent = total + "명";
+el.title = "본인 포함 " + total + "명";
 el.hidden = false;
 }
 function render() {
